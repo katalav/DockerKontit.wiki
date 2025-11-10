@@ -35,9 +35,9 @@ Tarkista versio komennolla:
 
 Päivitä WSL komentoriviltä:
 
-wsl --install
+`wsl --install`
 
-wsl --update
+`wsl --update`
 
 Lataa Docker Desctop paketti [Docks.docker](https://docs.docker.com/desktop/setup/install/windows-install/)sivuilta.
 
