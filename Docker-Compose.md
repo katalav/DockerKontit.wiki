@@ -8,13 +8,17 @@ version: '3.8' # Määrittelee käytettävän version
 services:
   # PostgreSQL-kontin asetukset
   postgresql:
-    image: postgres:18-trixie # Peruslevykuva muodosssa nimi:tagi-tagi-tagi
+    # Peruslevykuva muodosssa nimi:tagi-tagi-tagi
+    image: postgres:18-trixie
     ports:
-      - 5434:5432 # Oikeassa koneessa on jo 5432 portti käytössä annetaan kontin ulosnäkyväksi portiksi 5434
+      # Oikeassa koneessa on jo 5432 portti käytössä annetaan kontin ulosnäkyväksi portiksi 5434
+      - 5434:5432 
     environment:
-      - POSTGRES_PASSWORD=Q2werty7 # Salasanan luominen
+      # Salasanan luominen
+      - POSTGRES_PASSWORD=Q2werty7
     volumes:
-      - db:/var/lib/postgresql # Ohjataan postgres-datahakemiston tiedot taltioon db
+      # Ohjataan postgres-datahakemiston tiedot taltioon db
+      - db:/var/lib/postgresql 
   # Node-sovelluksen kontin asetukset
   app:
     build: 
@@ -27,5 +31,6 @@ services:
       - postgresql
     command: node app.js
 volumes: 
-  db: # Luodaan db-taltio
+  # Luodaan db-taltio
+  db: 
 ```
