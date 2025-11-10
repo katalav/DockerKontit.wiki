@@ -1,3 +1,7 @@
+Docker compse on ns. orkestrointisovellus (orchestrator), joka luo järjestelmän vaatimat kontit, taltiot ja verkot yml-tiedostoon kirjoitettujen ohjeiden perusteella. YAML on suosittu konfiguraatiotiedostojen rakenteita kuvaa kieli. Se on rakenteeltaan aiemmin asetusten määrittelyssä yleisimmin käytettyä XML-kieltä yksinkertaisempi ja nopeammin kirjoitettavissa. Tagien sijaan käytetään sisennettyjä lohkoja, joiden sisällä määritellään tarvittavat asetukset. Sisennykset tehdään 2 välilyönnillä. Kieli on sisennysten suhteen tarkka samalla tavoin kuin Python. Parametreja lueteltaessa käytetään --merkkiä.
+
+Seuraavassa esimerkissä määritellään varsinainen sovellus ja sen tietokantapalvelin `compose.yml`-tiedostossa:
+
 ```yml
 version: '3.8' # Määrittelee käytettävän version
 # Määritellään luotavat kontit
