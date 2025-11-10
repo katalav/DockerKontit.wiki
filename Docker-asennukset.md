@@ -7,4 +7,23 @@ Jotta virtualisointia voidaan käyttää, sen tuki on oltava päällä fyysisen 
 ## Asentaminen Windows-koneeseen
 Windows-alustalla asennus on järkevintä tehdä ottamalla käyttöön Windows Subsystem for Linux version 2 eli WSL2 ja asentamalla Docker Desktop-ohjelma virtualisoinnin hallintaa varten.
 
-## 
+## WSL2:n käyttöönotto
+
+Asennus edellyttää seuraavien komentojen suorittamista pääkäyttäjänä PowerShell- istunnossa.
+
+`dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
+
+Microsoftin ohjeen mukaan tietokone on käynnistettävä uudelleen. sit suoritetaan seuraava komento : 
+`dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
+
+Sit ladataan ja asennetaan **WSL2 Linux kernel**-päivitys. Linkistä. Step 4 löytyy.
+https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-2---check-requirements-for-running-wsl-2
+
+Asetetaan WSL2 oletusversioks PowerShell komennolla: 
+
+`wsl --list --online`
+
+Komennon suorittaminen tulostaa listan käytettävissäolevista jakeluista. Varsinainen asennus tehään komennolla : 
+
+`wsl.exe --install -d Debian`
+
