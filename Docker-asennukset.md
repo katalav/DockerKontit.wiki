@@ -27,3 +27,28 @@ Komennon suorittaminen tulostaa listan käytettävissäolevista jakeluista. Vars
 
 `wsl.exe --install -d Debian`
 
+## Docker-Desctop- ohjelman asentaminen
+
+Tarkista versio komennolla:
+
+`wsl --version`
+
+Päivitä WSL komentoriviltä:
+
+wsl --install
+
+wsl --update
+
+Lataa Docker Desctop paketti [Docks.docker](https://docs.docker.com/desktop/setup/install/windows-install/)sivuilta.
+
+sen jälkeen suorita komento 
+
+`$"Docker Desctop Installer.exe" install`
+
+ja sitte 
+
+`Start-Progress'Docker Desktop Installer.exe' -Wait Install` 
+
+Käynnistä Docker ja hyväksy ehdot. 
+
+
