@@ -6,3 +6,5 @@ Jotta virtualisointia voidaan käyttää, sen tuki on oltava päällä fyysisen 
 
 ## Asentaminen Windows-koneeseen
 Windows-alustalla asennus on järkevintä tehdä ottamalla käyttöön Windows Subsystem for Linux version 2 eli WSL2 ja asentamalla Docker Desktop-ohjelma virtualisoinnin hallintaa varten.
+
+## 
